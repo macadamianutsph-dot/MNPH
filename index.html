@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Macadamia Bliss — Premium Macadamia Nuts</title>
+  <meta name="description" content="Fresh, premium macadamia nuts. Small-batch roasted in coconut oil, lightly salted. Free PH shipping over ₱1,500." />
+  <meta name="theme-color" content="#0f172a" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Macadamia Bliss — Premium Macadamia Nuts" />
+  <meta property="og:description" content="Small-batch roasted macadamias. Free PH shipping over ₱1,500." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <meta property="og:url" content="" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='20' fill='%23f59e0b'/%3E%3Ccircle cx='24' cy='24' r='12' fill='%23fff7ed'/%3E%3C/svg%3E"/>
+  <style>
+    :root{
+      --bg:#0b1020;        /* deep slate */
+      --panel:#0f172a;     /* card bg */
+      --ink:#e5e7eb;       /* text */
+      --muted:#9ca3af;     /* secondary text */
+      --brand:#f59e0b;     /* amber */
+      --brand-ink:#1f2937; /* dark for contrasts */
+      --ok:#22c55e;        /* green */
+      --bad:#ef4444;       /* red */
+      --ring: 0 0 0 3px rgba(245,158,11,.35);
+      --radius: 18px;
+      --shadow:0 10px 25px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.2);
+      --container: 1100px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,#0b1020, #0a0f1d 35%, #0b1020);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--container);margin:auto;padding:0 20px}
+
+    /* Top notice */
+    .notice{background:linear-gradient(90deg,#f59e0b, #fbbf24);color:#111827;text-align:center;padding:10px 14px;font-weight:600}
+
+    /* Header */
+    header{position:sticky;top:0;z-index:50;background:rgba(15,23,42,.7);backdrop-filter: blur(8px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:10px;align-items:center;font-weight:800;letter-spacing:.3px}
+    .logo{width:34px;height:34px;border-radius:12px;background:radial-gradient(circle at 30% 30%, #fde68a, #f59e0b);box-shadow:inset 0 0 0 3px rgba(255,255,255,.2)}
+    .nav a{opacity:.9}
+    .nav-links{display:flex;gap:18px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03));box-shadow:var(--shadow);cursor:pointer;color:var(--ink);font-weight:700}
+    .btn:hover{transform:translateY(-1px);box-shadow:0 16px 40px rgba(0,0,0,.45),0 3px 10px rgba(0,0,0,.25)}
+    .btn.primary{background:linear-gradient(180deg,#f59e0b,#fbbf24);color:var(--brand-ink);border-color:#f59e0b}
+    .btn.ghost{background:transparent;box-shadow:none}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;padding:40px 0 24px}
+    .hero h1{font-size:clamp(28px, 5vw, 48px);line-height:1.1;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 24px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+    .hero-bottle{aspect-ratio:1/1;border-radius:24px;background:
+      radial-gradient(60% 60% at 30% 30%, rgba(255,255,255,.25), transparent),
+      linear-gradient(135deg,#f59e0b22,#ffffff10),
+      linear-gradient(180deg,#0f172a,#0b1020);
+      display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.12)}
+    .hero-badge{display:inline-flex;gap:8px;align-items:center;background:rgba(34,197,94,.15);color:#bbf7d0;border-radius:999px;padding:6px 10px;font-size:13px;border:1px solid rgba(34,197,94,.35)}
+
+    /* Grid sections */
+    section{padding:44px 0}
+    .grid{display:grid;gap:20px}
+
+    /* Products */
+    .products{grid-template-columns:repeat(3,1fr)}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+    .card-media{padding:16px}
+    .card-media .mock{border-radius:16px;height:200px;background:conic-gradient(from 45deg, #f59e0b 0 25%, #fde68a 0 50%, #f59e0b 0 75%, #fff7ed 0 100%);display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.2)}
+    .chip{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);font-size:13px}
+    .card-body{padding:16px;display:flex;flex-direction:column;gap:8px}
+    .price{font-weight:900;font-size:22px}
+    .unit{color:var(--muted);font-size:14px}
+
+    /* Cart drawer */
+    .drawer{position:fixed;inset:0;display:none}
+    .drawer.open{display:block}
+    .drawer .backdrop{position:absolute;inset:0;background:rgba(0,0,0,.55)}
+    .drawer .panel{position:absolute;top:0;right:0;width:min(520px,100%);height:100%;background:var(--panel);border-left:1px solid rgba(255,255,255,.12);box-shadow:var(--shadow);display:flex;flex-direction:column}
+    .drawer header{position:sticky;top:0;background:transparent;border:none}
+    .drawer .content{flex:1;overflow:auto;padding:18px}
+    .line{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0}
+    .qty{display:inline-flex;border:1px solid rgba(255,255,255,.14);border-radius:12px;overflow:hidden}
+    .qty button{background:transparent;border:none;color:var(--ink);padding:6px 10px;font-size:18px;cursor:pointer}
+    .qty input{width:48px;text-align:center;background:transparent;border:none;color:var(--ink);font-weight:700}
+
+    /* Badges/sections */
+    .section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:12px}
+    .section-head h2{margin:0;font-size:clamp(22px,4vw,32px)}
+    .muted{color:var(--muted)}
+
+    /* Testimonials */
+    .testi{grid-template-columns:repeat(3,1fr)}
+    .quote{padding:18px;border-radius:16px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02))}
+    .quote b{display:block;margin-bottom:8px}
+
+    /* FAQ */
+    details{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 14px;background:rgba(255,255,255,.03)}
+    details + details{margin-top:10px}
+    summary{cursor:pointer;font-weight:700}
+
+    /* Footer */
+    footer{padding:30px 0 60px;border-top:1px solid rgba(255,255,255,.06);color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr}
+      .products{grid-template-columns:1fr 1fr}
+      .testi{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width: 600px){
+      .products{grid-template-columns:1fr}
+      .testi{grid-template-columns:1fr}
+      .nav-links{display:none}
+      .hero-card{padding:16px}
+    }
+  </style>
+
+  <!-- JSON-LD: Organization & Product list -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Macadamia Bliss",
+    "url": "",
+    "logo": "",
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+  <div class="notice">Free PH shipping over ₱1,500 • Roasted weekly • Cash on Delivery available</div>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand" aria-label="Macadamia Bliss home">
+        <div class="logo" aria-hidden="true"></div>
+        <span>Macadamia Bliss</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#products">Shop</a>
+        <a href="#why">Why Macadamias</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="btn" id="openCart" aria-label="Open cart">🛒 <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="hero-badge">🥥 Roasted in coconut oil • 🧂 Lightly salted • 🌴 PH-sourced</div>
+        <h1>Premium Macadamia Nuts, <span style="color:var(--brand)">Fresh-Roasted</span> and Delivered Fast</h1>
+        <p>Small-batch macadamias with buttery crunch. No fillers. No shortcuts. Perfect for snacking, baking, or gifting.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="#products" class="btn primary">Shop Bestsellers</a>
+          <a href="#why" class="btn ghost">Why We’re Different</a>
+        </div>
+        <ul style="margin:14px 0 0;padding-left:18px;color:var(--muted)">
+          <li>Fresh roast every week</li>
+          <li>Free shipping over ₱1,500</li>
+          <li>100% satisfaction guarantee</li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <div class="hero-bottle" aria-hidden="true">
+          <!-- Simple inline illustration -->
+          <svg width="220" height="220" viewBox="0 0 200 200" role="img" aria-label="Jar of macadamias">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0%" stop-color="#fbbf24"/>
+                <stop offset="100%" stop-color="#f59e0b"/>
+              </linearGradient>
+            </defs>
+            <rect x="40" y="20" width="120" height="160" rx="16" fill="url(#g1)" stroke="#111827" stroke-opacity=".3"/>
+            <rect x="55" y="35" width="90" height="120" rx="10" fill="#fff7ed" opacity=".95"/>
+            <g fill="#f59e0b">
+              <circle cx="85" cy="75" r="10"/><circle cx="115" cy="75" r="10"/>
+              <circle cx="100" cy="95" r="10"/><circle cx="80" cy="115" r="10"/>
+              <circle cx="120" cy="115" r="10"/><circle cx="100" cy="135" r="10"/>
+            </g>
+          </svg>
+        </div>
+        <p class="muted" style="margin:10px 0 0">Pouches are nitrogen-flushed for freshness. Resealable.
+        </p>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products">
+      <div class="section-head">
+        <h2>Shop Macadamias</h2>
+        <div class="chip">✨ Use code <b>NUTLOVER10</b> for 10% off</div>
+      </div>
+      <div class="grid products" id="productGrid"></div>
+    </section>
+
+    <!-- Why us -->
+    <section id="why">
+      <div class="section-head">
+        <h2>Why Choose Us</h2>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="card" style="padding:16px">
+          <b>Fresh, Weekly Roasts</b>
+          <p class="muted">We roast in small batches for consistent crunch and buttery flavor.</p>
+        </div>
+        <div class="card" style="padding:16px">
+          <b>Clean Ingredients</b>
+          <p class="muted">Macadamias, coconut oil, sea salt. That’s it.</p>
+        </div>
+        <div class="card" style="padding:16px">
+          <b>PH-Friendly Shipping</b>
+          <p class="muted">Free nationwide shipping over ₱1,500. Metro Manila same-week delivery.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section>
+      <div class="section-head"><h2>Loved by Snackers</h2></div>
+      <div class="grid testi">
+        <div class="quote">⭐️⭐️⭐️⭐️⭐️<b>“Crazy fresh.”</b><span class="muted">— Bea, QC</span></div>
+        <div class="quote">⭐️⭐️⭐️⭐️⭐️<b>“Crunch + buttery.”</b><span class="muted">— Mark, Cebu</span></div>
+        <div class="quote">⭐️⭐️⭐️⭐️⭐️<b>“My baking secret.”</b><span class="muted">— Ana, Davao</span></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="section-head"><h2>FAQ</h2></div>
+      <details>
+        <summary>Do you offer unsalted or raw?</summary>
+        <p>Yes. Select the flavor dropdown on each product.</p>
+      </details>
+      <details>
+        <summary>How long is the shelf life?</summary>
+        <p>Up to 8 months sealed. Once opened, best within 4 weeks.</p>
+      </details>
+      <details>
+        <summary>Payment options?</summary>
+        <p>GCash, bank transfer, COD (selected areas).</p>
+      </details>
+    </section>
+
+    <!-- Contact / Newsletter -->
+    <section id="contact">
+      <div class="section-head"><h2>Stay in the loop</h2></div>
+      <form id="newsletter" class="card" style="padding:16px;gap:10px">
+        <label for="email">Email for deals (10% welcome coupon)</label>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <input id="email" type="email" placeholder="macadamianutsph@gmail.com" required style="flex:1;min-width:220px;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.04);color:var(--ink)"/>
+          <button class="btn primary" type="submit">Subscribe</button>
+        </div>
+        <small class="muted">We’ll send your code instantly.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap">
+        <div>
+          <div class="brand"><div class="logo"></div><span>Macadamia Bliss</span></div>
+          <p>Small-batch roasted macadamias. Based in PH.</p>
+        </div>
+        <div>
+          <p>Questions? <a href="mailto:macadamianutsph@gmail.com">macadamianutsph@gmail.com</a><br/>Viber/WhatsApp: 639922718228</p>
+        </div>
+      </div>
+      <div style="margin-top:20px;font-size:14px">© <span id="year"></span> Macadamia Bliss • All rights reserved</div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="drawer" id="cartDrawer" aria-hidden="true" role="dialog" aria-label="Shopping cart">
+    <div class="backdrop" data-close></div>
+    <div class="panel">
+      <div class="container">
+        <div class="nav">
+          <strong>🛒 Your Cart</strong>
+          <button class="btn ghost" data-close aria-label="Close cart">✕</button>
+        </div>
+      </div>
+      <div class="content" id="cartItems"></div>
+      <div style="padding:18px;border-top:1px solid rgba(255,255,255,.12)">
+        <div class="line"><span>Subtotal</span><b id="subtotal">₱0.00</b></div>
+        <div class="line"><span>Shipping</span><span id="shipping">₱0.00</span></div>
+        <div class="line"><span>Discount</span><span id="discount">₱0.00</span></div>
+        <div class="line" style="border-top:1px dashed rgba(255,255,255,.2);padding-top:10px"><b>Total</b><b id="total">₱0.00</b></div>
+        <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
+          <input id="coupon" placeholder="Coupon code" style="flex:1;min-width:160px;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.04);color:var(--ink)"/>
+          <button class="btn" id="applyCoupon">Apply</button>
+        </div>
+        <button class="btn primary" id="checkout" style="margin-top:12px;width:100%">Checkout via WhatsApp</button>
+        <small class="muted">No payment now. We’ll confirm your order first.</small>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ====== Config ======
+    const currency = new Intl.NumberFormat('en-PH', { style:'currency', currency:'PHP' });
+    const SHIPPING_THRESHOLD = 1500;
+    const SHIPPING_FEE = 120;
+    const COUPONS = { 'NUTLOVER10': 0.10 };
+
+    const PRODUCTS = [
+      { id:'mac-250', name:'Macadamia Nuts 250g', price: 550, badges:['Best for Snacking'], flavors:['Lightly Salted','Unsalted','Honey'], img: placeholderSVG('#fde68a','#f59e0b') },
+      { id:'mac-500', name:'Macadamia Nuts 500g', price: 980, badges:['Best Value'], flavors:['Lightly Salted','Unsalted','Honey'], img: placeholderSVG('#fbbf24','#f59e0b') },
+      { id:'mac-1000', name:'Macadamia Nuts 1kg', price: 1800, badges:['Free Shipping'], flavors:['Lightly Salted','Unsalted','Honey'], img: placeholderSVG('#f59e0b','#fbbf24') },
+    ];
+
+    // ====== State ======
+    const state = {
+      cart: load('cart', []),
+      coupon: load('coupon', ''),
+    };
+
+    // ====== DOM ======
+    const productGrid = document.getElementById('productGrid');
+    const cartDrawer = document.getElementById('cartDrawer');
+    const cartItems = document.getElementById('cartItems');
+    const cartCount = document.getElementById('cartCount');
+    const subtotalEl = document.getElementById('subtotal');
+    const shippingEl = document.getElementById('shipping');
+    const discountEl = document.getElementById('discount');
+    const totalEl = document.getElementById('total');
+
+    // ====== Init ======
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderProducts();
+    renderCart();
+
+    // ====== Product Rendering ======
+    function renderProducts(){
+      productGrid.innerHTML = PRODUCTS.map(p => `
+        <article class="card" data-id="${p.id}">
+          <div class="card-media">
+            <div class="mock"><img src="${p.img}" alt="${p.name}" style="mix-blend:multiply"></div>
+          </div>
+          <div class="card-body">
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px">${p.badges.map(b=>`<span class='chip'>${b}</span>`).join('')}</div>
+            <h3 style="margin:0">${p.name}</h3>
+            <div class="price">${currency.format(p.price)} <span class="unit">/ pouch</span></div>
+            <label class="muted" for="flv-${p.id}">Flavor</label>
+            <select id="flv-${p.id}" style="padding:10px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.04);color:var(--ink)">
+              ${p.flavors.map(f=>`<option value='${f}'>${f}</option>`).join('')}
+            </select>
+            <div style="display:flex;gap:10px;margin-top:8px">
+              <button class="btn" onclick="addToCart('${p.id}')">Add to Cart</button>
+              <button class="btn ghost" onclick="buyNow('${p.id}')">Buy Now</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // ====== Cart Logic ======
+    function addToCart(id){
+      const prod = PRODUCTS.find(p=>p.id===id);
+      const flavor = document.getElementById(`flv-${id}`).value;
+      const existing = state.cart.find(i=>i.id===id && i.flavor===flavor);
+      if(existing){ existing.qty += 1; } else { state.cart.push({ id, name: prod.name, price: prod.price, flavor, qty:1 }); }
+      save('cart', state.cart); renderCart(); openCart();
+    }
+
+    function buyNow(id){ addToCart(id); }
+
+    function removeItem(idx){ state.cart.splice(idx,1); save('cart', state.cart); renderCart(); }
+
+    function updateQty(idx, qty){
+      state.cart[idx].qty = Math.max(1, qty|0);
+      save('cart', state.cart); renderCart();
+    }
+
+    function renderCart(){
+      cartCount.textContent = state.cart.reduce((n,i)=>n+i.qty,0);
+      if(state.cart.length===0){ cartItems.innerHTML = `<p class='muted'>Your cart is empty.</p>`; }
+      else {
+        cartItems.innerHTML = state.cart.map((it,idx)=>`
+          <div class="line" style="align-items:flex-start">
+            <div>
+              <div><b>${it.name}</b> <span class="muted">• ${it.flavor}</span></div>
+              <div class="muted">${currency.format(it.price)}</div>
+            </div>
+            <div style="display:flex;gap:10px;align-items:center">
+              <div class="qty">
+                <button aria-label="Decrease" onclick="updateQty(${idx}, ${it.qty-1})">−</button>
+                <input aria-label="Quantity" value="${it.qty}" oninput="updateQty(${idx}, this.value)" />
+                <button aria-label="Increase" onclick="updateQty(${idx}, ${it.qty+1})">+</button>
+              </div>
+              <button class="btn ghost" aria-label="Remove" onclick="removeItem(${idx})">🗑️</button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      const subtotal = state.cart.reduce((s,i)=>s+i.price*i.qty,0);
+      const shipping = subtotal===0 ? 0 : (subtotal>=SHIPPING_THRESHOLD ? 0 : SHIPPING_FEE);
+      const discountRate = COUPONS[state.coupon?.toUpperCase?.()] || 0;
+      const discount = Math.round(subtotal * discountRate);
+      const total = Math.max(0, subtotal + shipping - discount);
+
+      subtotalEl.textContent = currency.format(subtotal);
+      shippingEl.textContent = shipping===0 ? 'FREE' : currency.format(shipping);
+      discountEl.textContent = discount===0 ? '—' : `−${currency.format(discount)}`;
+      totalEl.textContent = currency.format(total);
+      document.getElementById('coupon').value = state.coupon || '';
+    }
+
+    // ====== Drawer controls ======
+    const openBtn = document.getElementById('openCart');
+    const closeEls = cartDrawer.querySelectorAll('[data-close]');
+    openBtn.addEventListener('click', openCart);
+    closeEls.forEach(el=>el.addEventListener('click', closeCart));
+    document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeCart(); });
+
+    function openCart(){ cartDrawer.classList.add('open'); cartDrawer.setAttribute('aria-hidden','false'); }
+    function closeCart(){ cartDrawer.classList.remove('open'); cartDrawer.setAttribute('aria-hidden','true'); }
+
+    // ====== Coupons & Checkout ======
+    document.getElementById('applyCoupon').addEventListener('click', ()=>{
+      const code = document.getElementById('coupon').value.trim().toUpperCase();
+      state.coupon = code; save('coupon', code); renderCart();
+      if(!COUPONS[code]) alert('Invalid coupon');
+    });
+
+    document.getElementById('checkout').addEventListener('click', ()=>{
+      if(state.cart.length===0){ alert('Your cart is empty.'); return; }
+      const lines = state.cart.map(i=>`${i.qty} x ${i.name} (${i.flavor}) — ${currency.format(i.price*i.qty)}`);
+      const subtotal = state.cart.reduce((s,i)=>s+i.price*i.qty,0);
+      const shipping = subtotal>=SHIPPING_THRESHOLD?0:SHIPPING_FEE;
+      const discountRate = COUPONS[state.coupon?.toUpperCase?.()] || 0;
+      const discount = Math.round(subtotal*discountRate);
+      const total = Math.max(0, subtotal + shipping - discount);
+      const msg = encodeURIComponent(
+        `Hi! I'd like to order:\n\n${lines.join('\n')}\n\nSubtotal: ${currency.format(subtotal)}\nShipping: ${shipping===0?'FREE':currency.format(shipping)}\nDiscount: ${discount===0?'—':('-'+currency.format(discount))}\nTotal: ${currency.format(total)}\n\nName:\nAddress:\nCity/Province:\nPhone:\nPayment: GCash/COD/Bank\nCoupon: ${state.coupon||'—'}`
+      );
+      const phone = '639922718228'; // Update to your number without +
+      window.open(`https://wa.me/${phone}?text=${msg}`, '_blank');
+    });
+
+    // ====== Newsletter ======
+    document.getElementById('newsletter').addEventListener('submit', e=>{
+      e.preventDefault();
+      const email = document.getElementById('email').value.trim();
+      if(!email){ alert('Enter a valid email.'); return; }
+      save('lead', { email, ts: Date.now() });
+      alert('Thanks! Your 10% code is NUTLOVER10');
+      document.getElementById('email').value='';
+    });
+
+    // ====== Helpers ======
+    function save(key, val){ localStorage.setItem(key, JSON.stringify(val)); }
+    function load(key, fallback){ try{ return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch{ return fallback; } }
+
+    function placeholderSVG(a,b){
+      const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'>\n<defs><linearGradient id='g' x1='0' x2='1'><stop offset='0%' stop-color='${a}'/><stop offset='100%' stop-color='${b}'/></linearGradient></defs>\n<rect width='100%' height='100%' fill='url(%23g)'/>\n<circle cx='150' cy='200' r='60' fill='%23fff7ed'/>\n<circle cx='300' cy='200' r='60' fill='%23fff7ed'/>\n<circle cx='450' cy='200' r='60' fill='%23fff7ed'/>\n</svg>`;
+      return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+    }
+  </script>
+</body>
+</html>
